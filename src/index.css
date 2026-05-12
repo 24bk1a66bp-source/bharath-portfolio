@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* =========================
+   FONTS
+========================= */
+
+@font-face {
+  font-family: "Passengers";
+  src: url("./assets/fonts/Passengers.ttf");
+}
+
+@font-face {
+  font-family: "Jumans";
+  src: url("./assets/fonts/Jumans.otf");
+}
+
+@font-face {
+  font-family: "Quakduck";
+  src: url("./assets/fonts/Quakduck.otf");
+}
+
+@font-face {
+  font-family: "Maharaja";
+  src: url("./assets/fonts/maharaja.otf");
+}
+
+@font-face {
+  font-family: "Space";
+  src: url("./assets/fonts/SpaceGrotesk.ttf");
+}
+
+
+/* =========================
+   GLOBAL
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505;
+  color: white;
+  font-family: "Jumans", sans-serif;
+  overflow-x: hidden;
+}
+
+
+/* =========================
+   LENIS SMOOTH SCROLL
+========================= */
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+
+/* =========================
+   INTRO ANIMATIONS
+========================= */
+
+@keyframes fadeIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+    filter: blur(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+    filter: blur(0px);
+  }
+
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.animate-fadeInSlow {
+  animation: fadeIn 2.5s ease forwards;
+}
